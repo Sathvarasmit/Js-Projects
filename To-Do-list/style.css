@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  background: #00d9ff;
+background: radial-gradient(circle, rgba(0, 217, 255, 1) 0%, rgba(0, 64, 255, 1) 100%);
+}
+.To-Do{
+    background-color: white;
+    height: 320px;
+    width: 500px;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0px 0px 20px 2px  rgba(0, 0, 0, 0.77);
+}
+h2{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+ 
+}
+.icon{
+    height: 30px;
+    width: 30px;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #EFECE3;
+    border-radius: 35px;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 20px 0px  rgba(0, 0, 0, 0.5);
+}
+input{
+    flex: 1;
+    padding: 20px;
+    border:  0;
+    outline: 0;
+    background: transparent;
+}
+button{
+    font-size: medium;
+    color: white;
+    border: 0;
+    outline: 0;
+    padding: 16px 30px;
+    border-radius: 35px;
+    background-color: #1B211A;
+    box-shadow: 0px 0px 8px 2px  rgba(0, 0, 0, 0.5);
+
+}
+ul  {
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    gap: 10px;
+    position: relative;
+    
+}
+ul li{
+    list-style-type: none;
+     transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+li{
+    background-color: #e2bf6f;
+    padding: 8px 6px 8px 30px;
+    border-radius: 5px;
+    
+}
+li::before{
+    content: '';
+    position: absolute;
+    left: 7px;
+    height: 18px;
+    width: 18px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+ul li.checked{
+    text-decoration: line-through;
+    text-decoration-color: red;
+}
+ul li.checked::before{
+    background-image: url(https://img.icons8.com/?size=80&id=fPpX3ra4WRD6&format=png);
+    background-size: 18px 18px;
+    background-position: center;
+    background-repeat: no-repeat;
+}   
+ul li span{
+    position: absolute;
+    right: 0;
+    height: 10px;
+    width: 20px;
+    color: red;
+    font-size: 20px;
+    cursor: pointer;
+}
+.list {
+    background-color: rgba(208, 180, 180, 0.3);  /* Make background semi-transparent */
+    backdrop-filter: blur(10px);  /* Blur effect */
+    overflow-y: auto;
+    height: 120px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    border-radius: 5px;
+    box-shadow: 0px 0px 20px 0px  rgba(0, 0, 0, 0.5);
+}
+
+.list::-webkit-scrollbar {
+    display: none;  /* Chrome, Safari, Opera */
+}
