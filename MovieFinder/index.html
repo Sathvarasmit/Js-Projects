@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFinder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="mainDiv">
+    <div id="SearchBarContainer">
+        <button id="themeToggle">🌙 Dark Mode</button>
+
+        <button id="watchlistBtn">
+            <span>📋</span>
+            <span>My Watchlist</span>
+        </button>
+
+        <h1>🎬 MovieFinder</h1>
+        
+        <input id="searchBar" type="text" placeholder="Search for movies...">
+
+        <div class="dropdown">
+            <button class="dropbtn">Sort & Filter ▼</button>
+            <div class="dropdown-content">
+                <a href="#" id="sortRatingHigh">Rating: High to Low</a>
+                <a href="#" id="sortRatingLow">Rating: Low to High</a>
+                <a href="#" id="sortNameAsc">Name: A to Z</a>
+                <a href="#" id="sortNameDesc">Name: Z to A</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="movieList">
+        
+        <div class="movieCard">
+            <div class="movieRating">⭐ 9.2</div> <button class="addToWatchlist">+</button>
+            <img src="https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg" referrerpolicy="no-referrer" alt="The Godfather">
+            <div class="movieTitle">The Godfather</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.8</div> <button class="addToWatchlist">+</button>
+            <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg" referrerpolicy="no-referrer" alt="Inception">
+            <div class="movieTitle">Inception</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 9.0</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" referrerpolicy="no-referrer" alt="The Dark Knight">
+            <div class="movieTitle">The Dark Knight</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.7</div> <button class="addToWatchlist">+</button>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSngBJ0B7UDrLUkDlp6DCQLsEYuWR-DiHwbnxFFCniB3HiP3f3NZmR1-lKSC34ge6YXu4LX&s=10" referrerpolicy="no-referrer" alt="Interstellar">
+            <div class="movieTitle">Interstellar</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.0</div> <button class="addToWatchlist">+</button>
+            <img src="https://m.media-amazon.com/images/S/pv-target-images/274431b8945f779acab499a1625c2a3c9ebe1054d112aed3e55cd89c7d2ce41c.jpg" referrerpolicy="no-referrer" alt="Bahubali">
+            <div class="movieTitle">Bahubali</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.7</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg" referrerpolicy="no-referrer" alt="The Matrix">
+            <div class="movieTitle">The Matrix</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.8</div> <button class="addToWatchlist">+</button>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_SpVkWXBnRsBBNbDaV8dur-3jlOi6fepmxBrYGkzDwHj-xtDGP4jySn7xvonE9lqNpBdRWg&s=10" referrerpolicy="no-referrer" alt="Fight Club">
+            <div class="movieTitle">Fight Club</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.8</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg" referrerpolicy="no-referrer" alt="Forrest Gump">
+            <div class="movieTitle">Forrest Gump</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 9.3</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg" referrerpolicy="no-referrer" alt="Shawshank Redemption">
+            <div class="movieTitle">Shawshank Redemption</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 8.5</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg" referrerpolicy="no-referrer" alt="Gladiator">
+            <div class="movieTitle">Gladiator</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 7.9</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" referrerpolicy="no-referrer" alt="Titanic">
+            <div class="movieTitle">Titanic</div>
+        </div>
+
+        <div class="movieCard">
+            <div class="movieRating">⭐ 7.9</div> <button class="addToWatchlist">+</button>
+            <img src="https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg" referrerpolicy="no-referrer" alt="Avatar">
+            <div class="movieTitle">Avatar</div>
+        </div>
+    </div>
+</div>
+
+<div id="watchlistPage">
+    <div id="watchlistHeader">
+        <button id="backBtn">← Back to Movies</button>
+        <h1>📋 My Watchlist</h1>
+    </div>
+    
+    <div id="watchlistContainer">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

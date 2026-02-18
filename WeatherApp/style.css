@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: hsla(116, 100%, 50%, 0.357);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 30px;
+}
+.input {
+  padding: 10px;
+  margin-right: 10px;
+  border: 0;
+}
+.button {
+  padding: 10px;
+  border: 0;
+  border-radius: 5px;
+  background-color: hsla(129, 59%, 41%, 0.205);
+  color: hsl(142, 59%, 41%);
+}
+.button:hover {
+  background-color: hsla(129, 59%, 41%, 0.302);
+  color: hsla(0, 0%, 100%, 0.97);
+}
+.EnterWeather {
+  display: flex;
+  margin: 50px;
+}
+
+.card {
+    max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background: hsl(181, 70%, 45%);
+  background: linear-gradient(
+    0deg,
+    rgb(34, 192, 195) 0%,
+    hsl(41, 98%, 58%) 100%
+  );
+  border-radius: 10px;
+  box-shadow: 0px 0px 5px 3px hsla(0, 0%, 0%, 0.502);
+}
+.degree{
+     font-weight: bold;
+    color: hsla(0, 0%, 0%, 0.47);
+    font-size: 30px;
+}
+p{
+    font-weight: bold;
+    font-size: 20px;
+}
+.Emoji{
+    font-size: 7rem;
+    margin-bottom: 9px;
+}
+.humidity{
+    margin-bottom: 20px;
+}
+.cityName{
+    color: hsla(0, 0%, 0%, 0.42);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.degree{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#parent {
+  height: 90%;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  gap: 30px;
+  justify-content: center;
+}
+.cards {
+  height: 310px;
+  width: 220px;
+  /* background-color: red; */
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px 2px rgb(0, 0, 0);
+  background-image: url('https://i.pinimg.com/1200x/29/d5/4a/29d54ab4763e689d69277b1308b5eeb2.jpg');
+  background-size: cover;
+}
+.cards img{
+    height: 100%;
+    width: 100%;
+}
+.image {
+  display: none;
+}
+.btn {
+  display: flex;
+  justify-content: center;
+}
+.child{
+    display: flex;
+    gap: 40px;
+}
+#shuffleBtn{
+    font-size: 18px;
+    padding: 6px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: hsla(0, 59%, 41%, 0.669);
+    color: white;
+}
+#shuffleBtn:hover{
+    background-color: rgb(165, 42, 42);
+      transition: width 2s ease-out, background-color 1s linear;
+}
+h2{
+  transition: ease-in 3s;
+}
